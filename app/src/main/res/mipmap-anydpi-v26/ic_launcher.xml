@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  保底形态：roundIcon 指向这里。三层齐备，符合 Android 8+ / 13+ 规范：
+    background  深色不透明（保留原样，保证默认态不出现黑底/伪影）
+    foreground  透明底矢量番茄，收进 66dp 安全区
+    monochrome  独立纯白剪影矢量，供主题图标取色
+
+  主图标 android:icon 已改为 @drawable/ic_tomato_transparent（透明矢量，
+  赌桌面直接透壁纸）；这里作为 roundIcon / 兼容性保底，
+  所以无论哪种启动器，图形都不会变成默认机器人。
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/ic_launcher_background" />
+    <foreground android:drawable="@drawable/ic_launcher_foreground_vector" />
+    <monochrome android:drawable="@drawable/ic_launcher_monochrome" />
+</adaptive-icon>

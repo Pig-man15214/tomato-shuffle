@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Adaptive icon 的矢量前景层（替换旧 432×432 PNG）。
+  108×108dp，主体收进中心 66dp 安全区（缩放 0.72），四周 18dp 供 OEM
+  遮罩与视差动效。背景完全透明，系统重绘时抠到的是干净的番茄轮廓。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group android:scaleX="0.72" android:scaleY="0.72"
+        android:pivotX="54" android:pivotY="54">
+            <path android:pathData="M54,36 C68,36 80,47 80,60 C80,74 68,83 54,83 C40,83 28,74 28,60 C28,47 40,36 54,36 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="radial"
+                    android:centerX="50"
+                    android:centerY="50"
+                    android:gradientRadius="56"
+                    android:startColor="#FFFF6B60"
+                    android:centerColor="#FFF2413F"
+                    android:endColor="#FFD92C3A" />
+            </aapt:attr>
+            </path>
+            <path
+                android:pathData="M51,25 C51,23 57,23 57,25 L57,36 C57,38 51,38 51,36 Z"
+                android:fillColor="#FF2F8B48" />
+            <path
+                android:pathData="M32,32 A9,3.6 0 1,0 50,32 A9,3.6 0 1,0 32,32 Z"
+                android:fillColor="#FF4CB05E" />
+            <path
+                android:pathData="M58,32 A9,3.6 0 1,0 76,32 A9,3.6 0 1,0 58,32 Z"
+                android:fillColor="#FF4CB05E" />
+            <path
+                android:pathData="M38,41 A8,3.4 0 1,0 54,41 A8,3.4 0 1,0 38,41 Z"
+                android:fillColor="#FF43A455" />
+            <path
+                android:pathData="M54,41 A8,3.4 0 1,0 70,41 A8,3.4 0 1,0 54,41 Z"
+                android:fillColor="#FF43A455" />
+            <path
+                android:pathData="M48,25 A6,3.2 0 1,0 60,25 A6,3.2 0 1,0 48,25 Z"
+                android:fillColor="#FF3E9C50" />
+    </group>
+</vector>

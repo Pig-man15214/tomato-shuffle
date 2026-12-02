@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 不用 appcompat，直接系统 Material 主题。
+         状态栏/导航栏全透明，由 Activity 在代码里做 edge-to-edge。
+
+         【千万别开 windowTranslucentStatus / windowTranslucentNavigation】
+         那是 API 19 的旧式半透明栏：系统会在状态栏位置画一层半透明
+         深色渐变 scrim（就是那块"灰底"），而且会阻止内容真正延伸进去，
+         与 setDecorFitsSystemWindows(false) 相互冲突。
+         老版 WebView 工程这里显式写了 false，所以顶部是完全透明的。 -->
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowTranslucentNavigation">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+    </style>
+</resources>

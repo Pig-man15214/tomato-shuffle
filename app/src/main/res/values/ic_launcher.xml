@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 用 mipmap-anydpi-v26 指向自适应图标，老设备自动回退到 mipmap PNG -->
+</resources>

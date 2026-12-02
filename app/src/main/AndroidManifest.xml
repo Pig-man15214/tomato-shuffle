@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.tomato.app"
+    android:versionCode="1"
+    android:versionName="由混元4和杨浩哲共同创作">
+
+    <!-- 图片通过系统 Photo Picker 选取，结果用 MediaStore 写出 —— 两者都不需要存储权限 -->
+
+    <!-- 主图标：透明背景矢量，尝试让桌面/OEM 重绘直接透出壁纸。
+         roundIcon 仍指向 mipmap/ic_launcher 的 adaptive 三层结构作为保底。
+         mipmap-*dpi 的旧 PNG 原样保留，供设置页/抽屉等 legacy 场景回退。 -->
+    <application
+        android:name=".TomatoApp"
+        android:allowBackup="true"
+        android:hardwareAccelerated="true"
+        android:label="@string/app_name"
+        android:icon="@drawable/ic_tomato_transparent"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+
+        <activity
+            android:name=".MainActivity"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
